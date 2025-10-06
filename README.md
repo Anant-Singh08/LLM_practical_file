@@ -67,6 +67,7 @@ Follow the steps provided in each notebook to:
 ---
 ## Directory Structure
 
+```bash
 LLM-Practical-Experiments/
 │
 ├── Experiment_1_Transformer_TextGen.ipynb
@@ -79,5 +80,5 @@ LLM-Practical-Experiments/
 ├── Experiment_8_RLHF.ipynb
 ├── Experiment_9_Chatbot.ipynb
 ├── Experiment_10_CodeGeneration.ipynb
-
+```
 ---
